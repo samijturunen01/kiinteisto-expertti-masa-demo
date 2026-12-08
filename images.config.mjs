@@ -1,24 +1,22 @@
 /**
  * Image pipeline configuration (npm run images → scripts/process-images.mjs).
  *
- * List every photo the site uses. Each entry produces responsive WebP files
- * (public/images/<name>-<width>.webp), one JPEG fallback and an entry in
- * src/data/images.generated.json (intrinsic size for width/height → no layout shift).
- * Render them with <ResponsiveImage name="…" alt="…" sizes="…" /> (src/core/media).
- *
- * Follow the Master Prompt image policy: authentic company photos first, licensed stock as a
- * documented fallback (docs/ASSET_PROVENANCE.md, docs/IMAGE_REPLACEMENT_LIST.md), never AI photos.
- *
- * Example:
- *   images: {
- *     hero: { file: 'source-assets/original/hero.jpg', widths: [480, 720, 960, 1280, 1600] },
- *     team: { file: 'source-assets/original/team.jpg', widths: [480, 800, 1200], crop: [0, 0, 1600, 1000] },
- *   }
+ * The company has no photographs online (no website, no social media, no photos on its Google
+ * listing). Every photo below is licensed Unsplash stock used as an ILLUSTRATION only and is
+ * labelled "Kuvituskuva" on the site (docs/ASSET_PROVENANCE.md, docs/IMAGE_REPLACEMENT_LIST.md).
  */
 export default {
   outDir: 'public/images',
   manifest: 'src/data/images.generated.json',
-  /** WebP quality: authentic low-resolution photos often deserve a higher value (85+). */
   quality: 80,
-  images: {},
+  images: {
+    'kerrostalo-talvi': { file: 'source-assets/stock/kerrostalo-talvi-jarvi.jpg', widths: [480, 720, 960, 1280, 1600] },
+    'sisapiha-talvi': { file: 'source-assets/stock/sisapiha-talvi.jpg', widths: [480, 720, 960, 1280], crop: [0, 700, 2400, 2400] },
+    lumilapiot: { file: 'source-assets/stock/lumilapiot.jpg', widths: [480, 720, 960, 1280] },
+    'harava-lehdet': { file: 'source-assets/stock/harava-lehdet.jpg', widths: [480, 720, 960, 1280] },
+    ruohonleikkuri: { file: 'source-assets/stock/ruohonleikkuri.jpg', widths: [480, 720, 960, 1280] },
+    lammonjakohuone: { file: 'source-assets/stock/lammonjakohuone.jpg', widths: [480, 720, 960, 1280], crop: [0, 600, 2400, 1800] },
+    ilmanvaihto: { file: 'source-assets/stock/ilmanvaihto.jpg', widths: [480, 720, 960, 1280] },
+    tyokalut: { file: 'source-assets/stock/tyokalut.jpg', widths: [480, 720, 960, 1280] },
+  },
 }

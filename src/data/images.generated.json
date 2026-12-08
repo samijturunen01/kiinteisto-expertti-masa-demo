@@ -1,1 +1,91 @@
-{}
+{
+  "kerrostalo-talvi": {
+    "width": 1600,
+    "height": 1067,
+    "widths": [
+      480,
+      720,
+      960,
+      1280,
+      1600
+    ],
+    "fallback": 960
+  },
+  "sisapiha-talvi": {
+    "width": 1280,
+    "height": 1280,
+    "widths": [
+      480,
+      720,
+      960,
+      1280
+    ],
+    "fallback": 960
+  },
+  "lumilapiot": {
+    "width": 1280,
+    "height": 853,
+    "widths": [
+      480,
+      720,
+      960,
+      1280
+    ],
+    "fallback": 960
+  },
+  "harava-lehdet": {
+    "width": 1280,
+    "height": 854,
+    "widths": [
+      480,
+      720,
+      960,
+      1280
+    ],
+    "fallback": 960
+  },
+  "ruohonleikkuri": {
+    "width": 1280,
+    "height": 720,
+    "widths": [
+      480,
+      720,
+      960,
+      1280
+    ],
+    "fallback": 960
+  },
+  "lammonjakohuone": {
+    "width": 1280,
+    "height": 960,
+    "widths": [
+      480,
+      720,
+      960,
+      1280
+    ],
+    "fallback": 960
+  },
+  "ilmanvaihto": {
+    "width": 1280,
+    "height": 853,
+    "widths": [
+      480,
+      720,
+      960,
+      1280
+    ],
+    "fallback": 960
+  },
+  "tyokalut": {
+    "width": 1280,
+    "height": 853,
+    "widths": [
+      480,
+      720,
+      960,
+      1280
+    ],
+    "fallback": 960
+  }
+}

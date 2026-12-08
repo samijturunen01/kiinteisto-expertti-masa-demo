@@ -114,29 +114,29 @@ export const site = {
   locales: ['fi'],
   deployment: {
     repository: 'kiinteisto-expertti-masa-demo',
-    githubOwner: '',
+    githubOwner: 'samijturunen01',
     productionUrl: '',
   },
   business: {
-    legalName: '',
-    businessId: '',
-    phone: '',
-    email: '',
+    legalName: 'Kiinteistö-Expertti Masa Oy',
+    businessId: '2112858-0',
+    phone: '040 570 9991',
+    email: 'matti.jarvinen@kiinteistomasa.fi',
     address: { street: '', postalCode: '', city: '', country: 'FI' },
-    areaServed: [],
+    areaServed: ['Joensuu'],
     sameAs: [],
     schemaType: 'LocalBusiness',
   },
   seo: {
     titleTemplate: '%s | Kiinteistö-Expertti Masa Oy',
-    ogImage: '',
-    ogImageAlt: '',
+    ogImage: 'og.jpg',
+    ogImageAlt: 'Kiinteistö-Expertti Masa Oy – kiinteistönhuoltoa Joensuussa',
   },
   forms: {
     captchaAction: 'contact',
   },
   privacy: {
-    updated: '2026-12-03',
+    updated: '2026-12-08',
     retention: {},
     embeds: [],
   },
@@ -146,6 +146,6 @@ export const site = {
     payments: { selected: false, provider: '' },
   },
   performance: {
-    preloadFonts: [],
+    preloadFonts: ['archivo-latin-wdth-normal', 'source-sans-3-latin-wght-normal'],
   },
 } satisfies SiteConfig as SiteConfig
