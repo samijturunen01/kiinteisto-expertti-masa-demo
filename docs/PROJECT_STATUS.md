@@ -71,7 +71,7 @@ call bar, closing CTAs), email, Taloyhtiöille checklist, YTJ registry check.
 
 ## Current phase
 
-Phase 13 – deployment.
+Phase 14 – handover (deployed 8.12.2026).
 
 ## Completed
 
@@ -116,7 +116,7 @@ Phase 13 – deployment.
 
 ## Deployment status
 
-See the table at the top.
+Deployed 8.12.2026 via GitHub Actions (CI + Deploy green). `DEPLOY_ENABLED=true` on this repository only. Live check: all routes 200, unknown URL 404, noindex, Konseptidemo in footer, no console errors at 1366 and 390 px, intro plays and ends, `?palvelu=` preselect works, demo form shows "Demoversio – viestiä ei lähetetty."
 
 ## Next recommended action
 
