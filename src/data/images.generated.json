@@ -33,17 +33,6 @@
     ],
     "fallback": 960
   },
-  "harava-lehdet": {
-    "width": 1280,
-    "height": 854,
-    "widths": [
-      480,
-      720,
-      960,
-      1280
-    ],
-    "fallback": 960
-  },
   "ruohonleikkuri": {
     "width": 1280,
     "height": 720,

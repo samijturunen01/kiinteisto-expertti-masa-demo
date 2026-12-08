@@ -27,7 +27,6 @@ export const company = {
 export const photoCredits = [
   'K8',
   'Erik Mclean',
-  'Wendell Shinn',
   'Marc Pell',
   'Haberdoedas',
   'Pawel Czerwinski',
